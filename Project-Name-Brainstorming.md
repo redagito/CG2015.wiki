@@ -14,6 +14,7 @@ Gameplay signaling names:
 Over-the-top names:
 * Elite Dog Fighters 2 - Revenge of the Mordecai
 * Starshooter Fighter 3 - Ascension
+* Alpha Fore - Reunited
 
 In case of horror game:
 Deadly Stabbist 2 - The Bloodening
