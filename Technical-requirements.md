@@ -1,0 +1,1 @@
+OpenGL version used: 4.3 core
