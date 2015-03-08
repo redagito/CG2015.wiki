@@ -19,3 +19,4 @@ In case of horror game:
 Deadly Stabbist 2 - The Bloodening
 
 Omega Strike - Attack on Cthedra +1
+Adventure of Bacca
