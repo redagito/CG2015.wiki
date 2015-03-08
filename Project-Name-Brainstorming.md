@@ -23,6 +23,4 @@ Omega Strike - Attack on Cthedra +1
 Adventure of Bacca  
 Orbit Defenders
 
-Adventures of Bacca: Alpha Force - Attack on Cthedra
-
-ABAFAC
+Defenders of Cthedra
