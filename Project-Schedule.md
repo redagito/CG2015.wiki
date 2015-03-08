@@ -1,5 +1,11 @@
 Project schedule
 
-**08.03.2015. bis 00:00** - game/projekt Name + bildung der Gruppe auf CGSystem  
-**09.03.2015. bis 00:00** - Game Poster (Ernad)  
-**11.03.2015. bis 00:00** - Game Wiki (Robert)  
+**08.03.2015. bis 23:59** - game/projekt Name + bildung der Gruppe auf CGSystem (Robert/Ernad)  
+**09.03.2015. bis 23:59** - Game Poster (Ernad)  
+**11.03.2015. bis 23:59** - Game Wiki (Robert)  
+**12.03.2015. bis 23:59** - Hand Skatches (Ernad)  
+**13.03.2015. bis 19:00** - Game Poster print, und einreichung in die "box" (Robert/Ernad)  
+**14.03.2015. bis 23:59** - Game Proposal (Robert/Ernad)  
+**15.03.2015. bis 16:00** - Upload und Finish (Robert/Ernad)  
+**16.03.2015.** DEADLINE 0th Sub
+
