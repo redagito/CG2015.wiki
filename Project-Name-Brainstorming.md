@@ -18,4 +18,4 @@ Over-the-top names:
 In case of horror game:
 Deadly Stabbist 2 - The Bloodening
 
-Omega Strike - Attack on Cthedra
+Omega Strike - Attack on Cthedra +1
