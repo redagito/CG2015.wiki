@@ -9,4 +9,4 @@ _**14.03.2015. bis 23:59** - Game Proposal Finish (Ernad)_
 _**15.03.2015. bis 16:00** - Upload und Finish (Robert/Ernad)_  
 _**16.03.2015.** DEADLINE 0th Sub_
 
-_**04.05.2015.** DEADLINE 1th Sub_
+**04.05.2015.** DEADLINE 1th Sub
