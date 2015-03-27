@@ -9,3 +9,5 @@
 * Enemy ship model (se)
 * Scene with player ship model (se)
 * Scene with enemy ship model (se)
+* Fix normal mapping (jr)
+* General cleanup (jr)
