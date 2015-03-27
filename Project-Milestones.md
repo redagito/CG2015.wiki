@@ -3,3 +3,9 @@
 * Load obj files
 * Frustum culling
 * Research lens flare
+
+# Milestone 2 - 02.04.2015
+* Player ship model (se)
+* Enemy ship model (se)
+* Scene with player ship model (se)
+* Scene with enemy ship model (se)
