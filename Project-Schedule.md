@@ -17,6 +17,6 @@ _**13.03.2015. bis 19:00** - Game Poster print, und einreichung in die "box" (Er
 _**13.04.2015. bis 10:00** - Feedback Talk (Ernad/Robert)_  
 _**16.04.2015. bis 00:00** - Player ship model (Ernad)_  
 _**16.04.2015. bis 00:00** - Bloom (Robert)_  
-_**24.04.2015. bis 00:00** - Collision System (Ernad)_  
-_**24.04.2015. bis 00:00** - Basic Gameplay (Robert)_  
+**24.04.2015. bis 23:59** - Collision System (Ernad)  
+**24.04.2015. bis 23:59** - Basic Gameplay (Robert)  
 **04.05.2015.** DEADLINE 1th Sub
