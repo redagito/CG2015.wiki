@@ -6,8 +6,16 @@
 
 # Milestone 2 - 02.04.2015
 * Player ship model (se)
-* Enemy ship model (se)
 * Scene with player ship model (se)
-* Scene with enemy ship model (se)
 * Fix normal mapping (jr)
 * General cleanup (jr)
+
+# Milestone 3 - 16.04.2015
+* Player ship model final (se)
+* Scene with player ship model final (se)
+* New effect list (jr)
+* Bloom (jr)
+
+# Milestone 4 - 24.04.2015
+* Collision System (se)
+* Basic Gameplay (jr)
