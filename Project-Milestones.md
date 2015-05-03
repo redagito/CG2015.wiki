@@ -22,3 +22,7 @@
 # Milestone 5 - 24.04.2015
 * Collision System (se)
 * Basic Gameplay (jr)
+
+
+# Milestone 6 - 04.05.2015
+* Game States, Game System, Basic Gameplay, Title Screen (jr, se)
