@@ -9,4 +9,11 @@ _**14.03.2015. bis 23:59** - Game Proposal Finish (Ernad)_
 _**15.03.2015. bis 16:00** - Upload und Finish (Robert/Ernad)_  
 _**16.03.2015.** DEADLINE 0th Sub_
 
+_**02.04.2015. bis 23:59** - Bounding Sphere and View Frustum (Ernad)_  
+_**02.04.2015. bis 19:00** - Code Clean-Up (Robert)_  
+_**13.04.2015. bis 10:00** - Feedback Talk (Ernad/Robert)_  
+_**16.04.2015. bis 23:59** - Player ship model (Ernad)_  
+_**16.04.2015. bis 23:59** - Bloom (Robert)_  
+**24.04.2015. bis 23:59** - Collision System (Ernad)  
+**24.04.2015. bis 23:59** - Basic Gameplay (Robert)  
 **04.05.2015.** DEADLINE 1th Sub
