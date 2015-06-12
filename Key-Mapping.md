@@ -15,3 +15,6 @@ Implemented as
 * F5 - Changes texture mip mapping filtering between off, nearest neighbor and bilinear
 * F8 - View frustum culling toggle
 * F9 - Transparency toggle: Only affects debug overlay
+
+# Additional key mappings
+* 1 - Mouse capture toggle
