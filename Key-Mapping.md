@@ -6,3 +6,12 @@
 * F5 - Mip Mapping-Quality: Off/Nearest Neighbor/Linear
 * F8 - Viewfrustum-Culling on/off
 * F9 - Transparency on/off
+
+Implemented as
+* F1 - Unavailable/not implemented
+* F2 - Debug overlay toggle
+* F3 - Wireframe mode toggle
+* F4 - Changes texture filtering between nearest neighbor and bilinear
+* F5 - Changes texture mip mapping filtering between off, nearest neighbor and bilinear
+* F8 - View frustum culling toggle
+* F9 - Transparency toggle: Only affects debug overlay
