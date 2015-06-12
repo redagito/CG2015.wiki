@@ -18,3 +18,5 @@ Implemented as
 
 # Additional key mappings
 * 1 - Mouse capture toggle
+* 2 - Sets active renderer to deferred
+* 3 - Sets active renderer to forward
