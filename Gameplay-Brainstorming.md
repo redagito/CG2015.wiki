@@ -1,1 +1,1 @@
-Gameplay ideas
+In this version of the game the basic gameplay contains just ship movements by the user, and the camera which follows the ship. With the SPACE button the play can fire. After three seconds enemy ships being spawned. Till now we have not implemented a collision system, so we can’t hit them, so till now we don’t have a Win State. If the player don’t destroy all enemy ships till the mothership arrived (for now cca. 3 min) he loses -> Lose State. If you shoot all enemies before the mothership arrives -> Win State. 
